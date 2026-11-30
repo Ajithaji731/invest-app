@@ -10,6 +10,7 @@ let allocationChartInstance = null;
 // Category colors mapping matching styles.css variables
 const CATEGORY_COLORS = {
   'Stocks/ETFs': '#8b5cf6',   // Violet
+  'US Stocks': '#3b82f6',     // Blue
   'Mutual Funds': '#10b981',  // Emerald
   'EPF': '#f59e0b',           // Amber
   'PPF': '#06b6d4',           // Cyan

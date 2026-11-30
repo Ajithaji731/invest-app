@@ -470,7 +470,7 @@ function renderMonthlyUpdateView() {
 
   // Group assets by category
   const grouped = {};
-  const categories = ['Stocks/ETFs', 'Mutual Funds', 'EPF', 'PPF', 'NPS', 'Goals', 'Gold Investment', 'Emergency Fund'];
+  const categories = ['Stocks/ETFs', 'US Stocks', 'Mutual Funds', 'EPF', 'PPF', 'NPS', 'Goals', 'Gold Investment', 'Emergency Fund'];
   categories.forEach(cat => grouped[cat] = []);
   assets.forEach(asset => {
     if (grouped[asset.category]) {
@@ -607,16 +607,17 @@ function renderAnalysis() {
   const otherPerfs = perfList.filter(p => p.asset.category !== 'Stocks/ETFs');
   finalPerfList.push(...otherPerfs);
 
-  // Sort performance list by category order: Stocks/ETFs -> Mutual Funds -> rest
+  // Sort performance list by category order: Stocks/ETFs -> US Stocks -> Mutual Funds -> rest
   const categoryOrder = {
     'Stocks/ETFs': 1,
-    'Mutual Funds': 2,
-    'EPF': 3,
-    'PPF': 4,
-    'NPS': 5,
-    'Goals': 6,
-    'Gold Investment': 7,
-    'Emergency Fund': 8
+    'US Stocks': 2,
+    'Mutual Funds': 3,
+    'EPF': 4,
+    'PPF': 5,
+    'NPS': 6,
+    'Goals': 7,
+    'Gold Investment': 8,
+    'Emergency Fund': 9
   };
   const allAssets = portfolioState.getAssets();
   finalPerfList.sort((a, b) => {

@@ -29,6 +29,7 @@
   
   /* Category Colors */
   --color-stocks: #8b5cf6;       /* Violet */
+  --color-usstocks: #3b82f6;     /* Blue */
   --color-mfs: #10b981;          /* Emerald */
   --color-epf: #f59e0b;          /* Amber */
   --color-ppf: #06b6d4;          /* Cyan */
@@ -315,6 +316,7 @@ header.top-header {
 }
 
 .badge-stocks { background-color: rgba(139, 92, 246, 0.15); color: var(--color-stocks); }
+.badge-usstocks { background-color: rgba(59, 130, 246, 0.15); color: var(--color-usstocks); }
 .badge-mfs { background-color: rgba(16, 185, 129, 0.15); color: var(--color-mfs); }
 .badge-epf { background-color: rgba(245, 158, 11, 0.15); color: var(--color-epf); }
 .badge-ppf { background-color: rgba(6, 182, 212, 0.15); color: var(--color-ppf); }
