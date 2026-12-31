@@ -244,7 +244,7 @@ function renderDashboard() {
 
   // Total Core Invested KPI
   elements.kpiInvested.textContent = formatCurrency(metrics.totalCoreInvested);
-  // (Change footer is static "Excludes Emergency Fund & Goals")
+  // (Change footer is static "Excludes Goals")
 
   // MoM Return KPI
   if (metrics.mom && metrics.mom.change !== undefined) {
@@ -294,7 +294,10 @@ function renderDashboard() {
   portfolioCharts.renderAllocationChart(metrics.breakdown);
   
   const allMonths = portfolioState.getMonths();
-  const trendData = allMonths.map(m => {
+  const selectedIdx = allMonths.indexOf(selectedMonth);
+  const monthsUpToSelected = selectedIdx !== -1 ? allMonths.slice(0, selectedIdx + 1) : allMonths;
+  const recentMonths = monthsUpToSelected.slice(-12);
+  const trendData = recentMonths.map(m => {
     return { month: m, totalInvested: portfolioState.getPortfolioMetrics(m).totalInvested };
   });
   portfolioCharts.renderInvestedTrendChart(trendData);

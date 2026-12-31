@@ -510,7 +510,7 @@ function getPortfolioMetrics(monthStr) {
     const invested = currentRecords[assetId].invested || 0;
     
     totalInvested += invested;
-    if (asset.category !== 'Emergency Fund' && asset.category !== 'Goals') {
+    if (asset.category !== 'Goals') {
       totalCoreInvested += invested;
     }
 
